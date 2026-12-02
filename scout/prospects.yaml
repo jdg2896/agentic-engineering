@@ -364,3 +364,63 @@ rejected:
     suggestion: null
     reason: no-feed
     rejected_at: 2026-11-01
+  - key: llm.datasette.io
+    url: https://llm.datasette.io/
+    channel: citation
+    suggestion: null
+    reason: no-feed
+    rejected_at: 2026-12-02
+  - key: ai.google.dev
+    url: https://ai.google.dev/
+    channel: citation
+    suggestion: null
+    reason: no-feed
+    rejected_at: 2026-12-02
+  - key: cve.org
+    url: https://www.cve.org/
+    channel: citation
+    suggestion: null
+    reason: no-feed
+    rejected_at: 2026-12-02
+  - key: finance.yahoo.com
+    url: https://finance.yahoo.com/
+    channel: citation
+    suggestion: null
+    reason: no-feed
+    rejected_at: 2026-12-02
+  - key: github.com/simonw/research
+    url: https://github.com/simonw/research
+    channel: citation
+    suggestion: null
+    reason: no-recent-entries
+    rejected_at: 2026-12-02
+  - key: londonstockexchange.com
+    url: https://www.londonstockexchange.com/
+    channel: citation
+    suggestion: null
+    reason: no-feed
+    rejected_at: 2026-12-02
+  - key: lucumr.pocoo.org
+    url: https://lucumr.pocoo.org/
+    channel: citation
+    suggestion: null
+    reason: off-topic
+    rejected_at: 2026-12-02
+  - key: nytimes.com
+    url: https://www.nytimes.com/
+    channel: citation
+    suggestion: null
+    reason: unreachable
+    rejected_at: 2026-12-02
+  - key: ollama.com
+    url: https://ollama.com/
+    channel: citation
+    suggestion: null
+    reason: no-feed
+    rejected_at: 2026-12-02
+  - key: telegraph.co.uk
+    url: https://www.telegraph.co.uk/
+    channel: citation
+    suggestion: null
+    reason: unreachable
+    rejected_at: 2026-12-02

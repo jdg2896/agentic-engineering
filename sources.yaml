@@ -151,13 +151,11 @@ sources:
     url: https://github.com/letta-ai/letta/releases.atom
     cadence: weekly
     last_checked_at: 2026-10-08
-    consecutive_failures: 0
-    failing_since: null
-    last_http_status: 200
-    newest_entry_at: 2026-05-14
     feed_title: Release notes from letta
     site_url: https://github.com/letta-ai/letta/releases
-    enabled: true
+    enabled: false
+    retired_at: 2026-12-02
+    retired_reason: dead-silent
     notes: null
 
   - id: autogen-releases
@@ -189,13 +187,11 @@ sources:
     url: https://github.com/huggingface/smolagents/releases.atom
     cadence: weekly
     last_checked_at: 2026-10-08
-    consecutive_failures: 0
-    failing_since: null
-    last_http_status: 200
-    newest_entry_at: 2026-05-29
     feed_title: Release notes from smolagents
     site_url: https://github.com/huggingface/smolagents/releases
-    enabled: true
+    enabled: false
+    retired_at: 2026-12-02
+    retired_reason: dead-silent
     notes: null
 
   - id: mcp-servers-releases
@@ -351,13 +347,32 @@ sources:
     url: https://www.sh-reya.com/rss.xml
     cadence: weekly
     last_checked_at: 2026-10-08
-    consecutive_failures: 0
-    failing_since: null
-    last_http_status: 200
-    newest_entry_at: 2026-05-21
     feed_title: Shreya Shankar
     site_url: https://www.sh-reya.com/
-    enabled: true
+    enabled: false
+    retired_at: 2026-12-02
+    retired_reason: dead-silent
     notes: Added by Source review from Citation mining
     added_at: 2026-10-01
+    added_by: source-review
+
+  - id: claude-dev
+    type: rss
+    url: https://claude.dev/rss.xml
+    cadence: weekly
+    last_checked_at: 2026-06-02
+    enabled: true
+    notes: Added by Source review from Citation mining
+    added_at: 2026-12-02
+    added_by: source-review
+
+  - id: github-com-modelcontextprotocol-modelcontextprotocol
+    type: github-releases
+    url: 
+      https://github.com/modelcontextprotocol/modelcontextprotocol/releases.atom
+    cadence: weekly
+    last_checked_at: 2026-06-02
+    enabled: true
+    notes: Added by Source review from Citation mining
+    added_at: 2026-12-02
     added_by: source-review
