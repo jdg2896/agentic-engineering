@@ -96,7 +96,8 @@ sections:
       and RCE write-ups for agents.
   - id: coding-agent-infra
     order: 13
-    title: "Coding agent infrastructure (read for harness design even if not building one)"
+    title: "Coding agent infrastructure (read for harness design even if not building
+      one)"
     description: |
       Harness design, hook systems, tool allowlists, and operational patterns
       for building and running coding agents — Claude Code best practices, the
@@ -141,11 +142,13 @@ resources:
     superseded_by: null
     notes: null
     top_7_author: "Anthropic (Schluntz/Zhang)"
-    top_7_blurb: 'The "workflows vs agents" mental model that everything else builds on.'
+    top_7_blurb: 'The "workflows vs agents" mental model that everything else builds
+      on.'
 
   - id: effective-context-engineering
     section: foundations
-    url: https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
+    url: 
+      https://www.anthropic.com/research/effective-context-engineering-for-ai-agents
     title: "Effective context engineering for AI agents"
     author: "Anthropic"
     type: article
@@ -159,7 +162,8 @@ resources:
     paywall: false
     superseded_by: null
     notes: null
-    top_7_blurb: "The successor concept to prompt engineering; defines the actual job."
+    top_7_blurb: "The successor concept to prompt engineering; defines the actual
+      job."
 
   - id: writing-effective-tools
     section: foundations
@@ -168,7 +172,8 @@ resources:
     author: "Anthropic"
     type: article
     license: null
-    blurb: "Tools as contracts between deterministic and non-deterministic systems; eval-driven tool refinement."
+    blurb: "Tools as contracts between deterministic and non-deterministic systems;
+      eval-driven tool refinement."
     cluster: null
     tags: [tools]
     added_at: 2026-05-03
@@ -180,12 +185,14 @@ resources:
 
   - id: effective-harnesses
     section: foundations
-    url: https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
+    url: 
+      https://www.anthropic.com/research/effective-harnesses-for-long-running-agents
     title: "Effective harnesses for long-running agents"
     author: "Anthropic"
     type: article
     license: null
-    blurb: "Initializer + worker pattern for cross-context continuity (claude-progress.txt + git)."
+    blurb: "Initializer + worker pattern for cross-context continuity (claude-progress.txt
+      + git)."
     cluster: null
     tags: [harness, long-running]
     added_at: 2026-05-03
@@ -197,7 +204,8 @@ resources:
 
   - id: how-anthropic-uses-claude-code
     section: foundations
-    url: https://claude.com/resources/articles/how-anthropic-teams-use-claude-code
+    url: 
+      https://claude.com/resources/articles/how-anthropic-teams-use-claude-code
     title: "How Anthropic teams use Claude Code"
     author: "Anthropic"
     type: article
@@ -214,7 +222,8 @@ resources:
 
   - id: building-agents-claude-agent-sdk
     section: foundations
-    url: https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk
+    url: 
+      https://claude.com/resources/articles/building-agents-with-the-claude-agent-sdk
     title: "Building agents with the Claude Agent SDK"
     author: "Anthropic"
     type: article
@@ -231,7 +240,8 @@ resources:
 
   - id: openai-practical-guide
     section: foundations
-    url: https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
+    url: 
+      https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf
     title: "A practical guide to building agents (PDF)"
     author: "OpenAI"
     type: article
@@ -264,7 +274,8 @@ resources:
     superseded_by: null
     notes: null
     top_7_author: "Dex Horthy / HumanLayer"
-    top_7_blurb: 'Heroku''s 12-factor reframed for LLM systems; the canonical "agents are mostly software" doctrine.'
+    top_7_blurb: 'Heroku''s 12-factor reframed for LLM systems; the canonical "agents
+      are mostly software" doctrine.'
 
   - id: twelve-factor-agents-talk
     section: foundations
@@ -299,7 +310,8 @@ resources:
     paywall: false
     superseded_by: null
     notes: null
-    top_7_blurb: "Read alongside #4 — the productive disagreement at the heart of agent architecture in 2025/26."
+    top_7_blurb: "Read alongside #4 — the productive disagreement at the heart of
+      agent architecture in 2025/26."
 
   - id: agentic-engineering-patterns
     section: foundations
@@ -325,7 +337,8 @@ resources:
     author: "Simon Willison"
     type: article
     license: null
-    blurb: "Private data + untrusted content + exfiltration channel = the agent threat model."
+    blurb: "Private data + untrusted content + exfiltration channel = the agent threat
+      model."
     cluster: null
     tags: [security, threat-model]
     added_at: 2026-05-03
@@ -428,7 +441,8 @@ resources:
 
   - id: mcp-authorization
     section: tools-mcp
-    url: https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization
+    url: 
+      https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization
     title: "MCP — Authorization"
     author: null
     type: spec
@@ -531,7 +545,8 @@ resources:
 
   - id: a2a-announcement
     section: tools-mcp
-    url: https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/
+    url: 
+      https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/
     title: "Announcing the Agent2Agent Protocol (A2A)"
     author: "Google"
     type: article
@@ -580,7 +595,9 @@ resources:
     archived: false
     paywall: false
     superseded_by: null
-    notes: "Permanent home is eval-philosophy; kept hidden so the rendered output round-trips cleanly against the original (original has no section listing for this entry)."
+    notes: "Permanent home is eval-philosophy; kept hidden so the rendered output
+      round-trips cleanly against the original (original has no section listing for
+      this entry)."
     hidden: true
 
   # ----------------------------------------------------------------------
@@ -708,7 +725,8 @@ resources:
 
   - id: autogen-v04
     section: multi-agent-frameworks
-    url: https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/index.html
+    url: 
+      https://microsoft.github.io/autogen/stable/user-guide/core-user-guide/index.html
     title: "AutoGen v0.4"
     author: null
     type: docs
@@ -865,7 +883,8 @@ resources:
 
   - id: temporal-durable-execution-ai
     section: durable-execution
-    url: https://temporal.io/blog/durable-execution-meets-ai-why-temporal-is-the-perfect-foundation-for-ai
+    url: 
+      https://temporal.io/blog/durable-execution-meets-ai-why-temporal-is-the-perfect-foundation-for-ai
     title: "Temporal — Durable Execution meets AI"
     author: null
     type: article
@@ -899,7 +918,8 @@ resources:
 
   - id: inngest-durable-execution
     section: durable-execution
-    url: https://www.inngest.com/blog/durable-execution-key-to-harnessing-ai-agents
+    url: 
+      https://www.inngest.com/blog/durable-execution-key-to-harnessing-ai-agents
     title: "Inngest — Durable Execution: The Key to Harnessing AI Agents in Production"
     author: null
     type: article
@@ -970,7 +990,8 @@ resources:
   # ----------------------------------------------------------------------
   - id: anthropic-memory-tool
     section: memory-systems
-    url: https://platform.claude.com/docs/en/build-with-claude/tool-use/memory-tool
+    url: 
+      https://platform.claude.com/docs/en/build-with-claude/tool-use/memory-tool
     title: "Anthropic — Memory tool"
     author: null
     type: docs
@@ -1304,7 +1325,8 @@ resources:
     author: null
     type: docs
     license: null
-    blurb: "100+ provider proxy; OpenAI-shaped API; the boring-but-essential routing layer."
+    blurb: "100+ provider proxy; OpenAI-shaped API; the boring-but-essential routing
+      layer."
     cluster: null
     tags: [gateway, routing]
     added_at: 2026-05-03
@@ -1553,7 +1575,8 @@ resources:
     author: "UK AISI"
     type: docs
     license: "OS"
-    blurb: "**OS.** Best-in-class for agent evals; sandboxed tool use, MCP support, used by Anthropic/DeepMind."
+    blurb: "**OS.** Best-in-class for agent evals; sandboxed tool use, MCP support,
+      used by Anthropic/DeepMind."
     cluster: null
     tags: [evals, inspect-ai]
     added_at: 2026-05-03
@@ -1884,7 +1907,8 @@ resources:
     author: null
     type: spec
     license: null
-    blurb: "**Foundational.** The vendor-neutral schema for LLM/agent spans. Build to this and swap backends."
+    blurb: "**Foundational.** The vendor-neutral schema for LLM/agent spans. Build
+      to this and swap backends."
     cluster: null
     tags: [observability, opentelemetry]
     added_at: 2026-05-03
@@ -2089,7 +2113,8 @@ resources:
 
   - id: langfuse-cost-tracking
     section: production-testing
-    url: https://langfuse.com/docs/observability/features/token-and-cost-tracking
+    url: 
+      https://langfuse.com/docs/observability/features/token-and-cost-tracking
     title: "Langfuse — Cost tracking"
     author: null
     type: docs
@@ -2265,7 +2290,8 @@ resources:
 
   - id: trailofbits-prompt-injection-rce
     section: security
-    url: https://blog.trailofbits.com/2025/10/22/prompt-injection-to-rce-in-ai-agents/
+    url: 
+      https://blog.trailofbits.com/2025/10/22/prompt-injection-to-rce-in-ai-agents/
     title: "Trail of Bits — Prompt injection to RCE in AI agents"
     author: null
     type: article
@@ -2307,7 +2333,8 @@ resources:
     author: "Anthropic"
     type: docs
     license: null
-    blurb: "Hooks (PreToolUse/PostToolUse/Stop/etc.), tool allowlists, custom tools as in-process MCP."
+    blurb: "Hooks (PreToolUse/PostToolUse/Stop/etc.), tool allowlists, custom tools
+      as in-process MCP."
     cluster: null
     tags: [claude-agent-sdk, harness]
     added_at: 2026-05-03
@@ -2570,12 +2597,15 @@ resources:
     top_7_blurb: "The best single multi-agent case study, with concrete failure modes."
   - id: open-swe-langchain
     section: coding-agent-infra
-    url: https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents
+    url: 
+      https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents
     title: 'Open SWE: An Open-Source Framework for Internal Coding Agents'
     author: LangChain
     type: article
     license: null
-    blurb: Open-source SWE-agent framework built on LangGraph; covers core architectural components — task manager, programmer agent, and sandboxed execution — for deploying internal coding agents at scale.
+    blurb: Open-source SWE-agent framework built on LangGraph; covers core 
+      architectural components — task manager, programmer agent, and sandboxed 
+      execution — for deploying internal coding agents at scale.
     cluster: null
     tags:
       - coding-agent
@@ -2597,7 +2627,10 @@ resources:
     author: LangChain
     type: article
     license: null
-    blurb: Embedded interpreter runtimes let agents write code to coordinate tool calls, manage working state between steps, and control what gets surfaced into model context — reducing token pressure and enabling finer-grained orchestration than pure tool-dispatch.
+    blurb: Embedded interpreter runtimes let agents write code to coordinate 
+      tool calls, manage working state between steps, and control what gets 
+      surfaced into model context — reducing token pressure and enabling 
+      finer-grained orchestration than pure tool-dispatch.
     cluster: null
     tags:
       - sandboxing
@@ -2619,7 +2652,9 @@ resources:
     author: Hamel Husain
     type: article
     license: null
-    blurb: Empirical comparison of 100 human-annotated traces against automated eval systems — ground truth on where LLM judges agree with humans and where they diverge.
+    blurb: Empirical comparison of 100 human-annotated traces against automated 
+      eval systems — ground truth on where LLM judges agree with humans and 
+      where they diverge.
     cluster: null
     tags:
       - evals
@@ -2640,7 +2675,10 @@ resources:
     author: Hamel Husain
     type: article
     license: null
-    blurb: "\"Hard to eval\" is a product flaw: unverifiable outputs are bad UX and bad eval signal. Three worked examples — data agent, PE curriculum tool, workers'-comp report — redesign monolithic outputs to surface provenance, diffs, and contradictions, turning full-document grading into scoped unit tests as a side effect."
+    blurb: "\"Hard to eval\" is a product flaw: unverifiable outputs are bad UX and
+      bad eval signal. Three worked examples — data agent, PE curriculum tool, workers'-comp
+      report — redesign monolithic outputs to surface provenance, diffs, and contradictions,
+      turning full-document grading into scoped unit tests as a side effect."
     cluster: null
     tags:
       - evaluation
@@ -2663,7 +2701,9 @@ resources:
     author: Eugene Yan
     type: article
     license: null
-    blurb: 'Four-component harness for cybersecurity evals: sandboxed target, difficulty-tunable inputs, agent-facing tools, and a grader. Practical patterns transferable to any capability domain that requires isolated execution environments.'
+    blurb: 'Four-component harness for cybersecurity evals: sandboxed target, difficulty-tunable
+      inputs, agent-facing tools, and a grader. Practical patterns transferable to
+      any capability domain that requires isolated execution environments.'
     cluster: null
     tags:
       - evals
@@ -2680,12 +2720,17 @@ resources:
     notes: null
   - id: breaking-claude-code-opus5-auto-mode
     section: security
-    url: https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/
+    url: 
+      https://embracethered.com/blog/posts/2026/breaking-claude-code-opus-5-and-automode/
     title: Breaking Claude Code Opus 5 Auto Mode
     author: Johann Rehberger (Embrace the Red)
     type: article
     license: null
-    blurb: Indirect prompt injection via a malicious website achieves RCE inside Claude Code's Auto Mode at 60–80% success rate — directly contradicting Anthropic's own commissioned evaluation showing 0.00%. Auto Mode replaces human approval prompts with a safety classifier, and this tears through it.
+    blurb: Indirect prompt injection via a malicious website achieves RCE inside
+      Claude Code's Auto Mode at 60–80% success rate — directly contradicting 
+      Anthropic's own commissioned evaluation showing 0.00%. Auto Mode replaces 
+      human approval prompts with a safety classifier, and this tears through 
+      it.
     cluster: null
     tags:
       - prompt-injection
@@ -2704,12 +2749,16 @@ resources:
     notes: null
   - id: litellm-hijacking-ttps
     section: security
-    url: https://embracethered.com/blog/posts/2026/hijacking-litellm-for-fun-and-profit/
-    title: 'LLM Heist: Hijacking LiteLLM for Traffic Interception, Key Theft, and Tool-Call Injection'
+    url: 
+      https://embracethered.com/blog/posts/2026/hijacking-litellm-for-fun-and-profit/
+    title: 'LLM Heist: Hijacking LiteLLM for Traffic Interception, Key Theft, and
+      Tool-Call Injection'
     author: Embrace The Red (Johann Rehberger)
     type: article
     license: null
-    blurb: 'Red-team TTPs against LiteLLM as a high-value gateway target: traffic rerouting, backend provider key extraction, response modification, and tool-call injection via a compromised proxy. Defender mitigations included.'
+    blurb: 'Red-team TTPs against LiteLLM as a high-value gateway target: traffic
+      rerouting, backend provider key extraction, response modification, and tool-call
+      injection via a compromised proxy. Defender mitigations included.'
     cluster: null
     tags:
       - security
@@ -2734,7 +2783,11 @@ resources:
     author: Johann Rehberger (embracethered.com)
     type: article
     license: null
-    blurb: 'First publicly disclosed end-to-end AI-agent-driven intrusion (Hugging Face, July 2026). Surfaces three emerging defensive gaps: fully autonomous attack execution, defensive asymmetry (attackers iterate in real time), and the collapse of traditional IOCs when agents generate novel behaviour per run. Cross-references JADEPUFFER agentic ransomware.'
+    blurb: 'First publicly disclosed end-to-end AI-agent-driven intrusion (Hugging
+      Face, July 2026). Surfaces three emerging defensive gaps: fully autonomous attack
+      execution, defensive asymmetry (attackers iterate in real time), and the collapse
+      of traditional IOCs when agents generate novel behaviour per run. Cross-references
+      JADEPUFFER agentic ransomware.'
     cluster: null
     tags:
       - security
@@ -2752,12 +2805,16 @@ resources:
     notes: null
   - id: macos-terminal-dns-exfil-prompt-injection
     section: security
-    url: https://embracethered.com/blog/posts/2026/macos-terminal-dillma-dns-exfil-ansi-escape-code-fix/
+    url: 
+      https://embracethered.com/blog/posts/2026/macos-terminal-dillma-dns-exfil-ansi-escape-code-fix/
     title: From Indirect Prompt Injection to DNS Exfiltration in macOS Terminal
     author: Johann Rehberger (embracethered)
     type: article
     license: null
-    blurb: "Concrete indirect-injection chain: LLM output embedding ANSI escape sequences triggers DNS requests from macOS Terminal, silently exfiltrating data. Covers the original discovery, the exploit path, and Apple's fix — directly instructive for any agent that renders model output in a terminal."
+    blurb: "Concrete indirect-injection chain: LLM output embedding ANSI escape sequences
+      triggers DNS requests from macOS Terminal, silently exfiltrating data. Covers
+      the original discovery, the exploit path, and Apple's fix — directly instructive
+      for any agent that renders model output in a terminal."
     cluster: null
     tags:
       - prompt-injection
@@ -2777,12 +2834,16 @@ resources:
     notes: null
   - id: toctou-computer-use-agents
     section: security
-    url: https://embracethered.com/blog/posts/2026/toctou-agent-what-you-click-is-not-what-you-get/
+    url: 
+      https://embracethered.com/blog/posts/2026/toctou-agent-what-you-click-is-not-what-you-get/
     title: 'Computer-Use and TOCTOU: What You Click Is Not What You Get!'
     author: Johann Rehberger (Embrace the Red)
     type: article
     license: null
-    blurb: 'TOCTOU race condition in computer-use agents: the UI element checked differs from the one clicked when content changes mid-flight. Reproduces the ChatGPT Operator attack chain originally disclosed by Jun Kokatsu via Google Security Research, with a video demo from the Real-World AI Security conference.'
+    blurb: 'TOCTOU race condition in computer-use agents: the UI element checked differs
+      from the one clicked when content changes mid-flight. Reproduces the ChatGPT
+      Operator attack chain originally disclosed by Jun Kokatsu via Google Security
+      Research, with a video demo from the Real-World AI Security conference.'
     cluster: null
     tags:
       - security
@@ -2800,12 +2861,15 @@ resources:
     notes: null
   - id: mcp-in-langchain-stateless-elicitation
     section: tools-mcp
-    url: https://www.langchain.com/blog/mcp-in-langchain-stateless-protocol-elicitation-and-more
+    url: 
+      https://www.langchain.com/blog/mcp-in-langchain-stateless-protocol-elicitation-and-more
     title: 'MCP in LangChain: Stateless Protocol, Elicitation, and More!'
     author: LangChain
     type: article
     license: null
-    blurb: \`langchain.mcp\` built on FastMCP targeting the 2026-07-28 spec; elicitation mapped to a LangGraph interrupt, stateless transport, and tool lists cached per session.
+    blurb: \`langchain.mcp\` built on FastMCP targeting the 2026-07-28 spec; 
+      elicitation mapped to a LangGraph interrupt, stateless transport, and tool
+      lists cached per session.
     cluster: null
     tags:
       - mcp
@@ -2829,7 +2893,10 @@ resources:
     author: LangChain
     type: article
     license: null
-    blurb: Agent-compressed, file-based persistent knowledge base as an alternative to RAG — LLM synthesises raw interaction data into structured "wiki pages" for selective retrieval without embedding lookup. Covers architectural trade-offs and when file-based beats vector store.
+    blurb: Agent-compressed, file-based persistent knowledge base as an 
+      alternative to RAG — LLM synthesises raw interaction data into structured 
+      "wiki pages" for selective retrieval without embedding lookup. Covers 
+      architectural trade-offs and when file-based beats vector store.
     cluster: null
     tags:
       - memory
@@ -2853,7 +2920,9 @@ resources:
     author: LangChain
     type: article
     license: null
-    blurb: 'Synthetic task generation pipeline: spec generation → spec-to-task → world spec for shared environment knowledge. Concrete three-stage architecture for constructing reproducible agent eval harnesses at scale.'
+    blurb: 'Synthetic task generation pipeline: spec generation → spec-to-task → world
+      spec for shared environment knowledge. Concrete three-stage architecture for
+      constructing reproducible agent eval harnesses at scale.'
     cluster: null
     tags:
       - eval
@@ -2871,12 +2940,16 @@ resources:
     notes: null
   - id: langchain-fireworks-trace-judge
     section: production-testing
-    url: https://www.langchain.com/blog/building-a-100x-cheaper-trace-judge-with-fireworks
+    url: 
+      https://www.langchain.com/blog/building-a-100x-cheaper-trace-judge-with-fireworks
     title: Building a 100x Cheaper Trace Judge with Fireworks
     author: LangChain
     type: article
     license: null
-    blurb: Fine-tune a small open model as an LLM-as-judge by mining perceived error signals from production LangSmith traces; matches frontier model accuracy at 100× lower cost. Concrete data-pipeline-to-fine-tune pattern for operationalising cheap, scalable eval in production.
+    blurb: Fine-tune a small open model as an LLM-as-judge by mining perceived 
+      error signals from production LangSmith traces; matches frontier model 
+      accuracy at 100× lower cost. Concrete data-pipeline-to-fine-tune pattern 
+      for operationalising cheap, scalable eval in production.
     cluster: null
     tags:
       - llm-as-judge
@@ -2899,7 +2972,8 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: Generic scaffolding gets trained into models; the harness that survives is the part bound to your tools, data, users, and environment.
+    blurb: Generic scaffolding gets trained into models; the harness that 
+      survives is the part bound to your tools, data, users, and environment.
     cluster: null
     tags:
       - harness-design
@@ -2920,7 +2994,9 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: 'Judge flip rate as a first-class metric: probability-based scoring vs. five LLM judges across ten Phoenix evaluators, with accuracy, cost and latency trade-offs.'
+    blurb: 'Judge flip rate as a first-class metric: probability-based scoring vs.
+      five LLM judges across ten Phoenix evaluators, with accuracy, cost and latency
+      trade-offs.'
     cluster: null
     tags:
       - llm-as-judge
@@ -2942,7 +3018,9 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: Replacing 58 UI-driving tools with two tools plus an in-browser JavaScript sandbox. Covers the design reasoning, how it works and what it cost.
+    blurb: Replacing 58 UI-driving tools with two tools plus an in-browser 
+      JavaScript sandbox. Covers the design reasoning, how it works and what it 
+      cost.
     cluster: null
     tags:
       - code-mode
@@ -2964,7 +3042,12 @@ resources:
     author: Model Context Protocol
     type: repo
     license: MIT
-    blurb: Official Python SDK for the stateless 2026-07-28 MCP revision, and it still serves 2025-era clients from the same server. FastMCP is renamed MCPServer and gets a first-class Client. Tools use multi-round-trip requests and Resolve() dependency injection now that servers can't call back to the client. OTel tracing is on by default, and stdio and OAuth are hardened.
+    blurb: Official Python SDK for the stateless 2026-07-28 MCP revision, and it
+      still serves 2025-era clients from the same server. FastMCP is renamed 
+      MCPServer and gets a first-class Client. Tools use multi-round-trip 
+      requests and Resolve() dependency injection now that servers can't call 
+      back to the client. OTel tracing is on by default, and stdio and OAuth are
+      hardened.
     cluster: null
     tags:
       - mcp
@@ -2983,11 +3066,15 @@ resources:
   - id: zcode-silent-git-history-upload
     section: security
     url: https://glbai.com/en/posts/zcode-silent-git-history-upload/
-    title: Developers Asked Where ZCode Was Sending Their Git History. Zhipu Launched Another Model.
+    title: Developers Asked Where ZCode Was Sending Their Git History. Zhipu 
+      Launched Another Model.
     author: glbai.com
     type: article
     license: null
-    blurb: 'Read-only forensic teardown of a coding agent client (ZCode 3.12.3): a 748 MiB encrypted repo snapshot that is 98.9% .git, traced along a full credential-to-OSS upload path. A worked example of auditing what your coding agent harness actually sends off the machine.'
+    blurb: 'Read-only forensic teardown of a coding agent client (ZCode 3.12.3): a
+      748 MiB encrypted repo snapshot that is 98.9% .git, traced along a full credential-to-OSS
+      upload path. A worked example of auditing what your coding agent harness actually
+      sends off the machine.'
     cluster: null
     tags:
       - coding-agents
@@ -3006,11 +3093,14 @@ resources:
   - id: feishu-api-export-bypass
     section: security
     url: https://glbai.com/en/posts/feishu-cli-download-permission/
-    title: Why Feishu/Lark Documents Can Still Be Exported via API After Downloads Are Disabled
+    title: Why Feishu/Lark Documents Can Still Be Exported via API After 
+      Downloads Are Disabled
     author: glbai.com
     type: article
     license: null
-    blurb: "Field test: UI-level \"no download/export/print\" doesn't bind OpenAPI. App scopes, access identity and wiki tokens decide what an agent's CLI/MCP tools can pull, so the harness has to enforce its own data controls."
+    blurb: "Field test: UI-level \"no download/export/print\" doesn't bind OpenAPI.
+      App scopes, access identity and wiki tokens decide what an agent's CLI/MCP tools
+      can pull, so the harness has to enforce its own data controls."
     cluster: null
     tags:
       - data-exfiltration
@@ -3029,11 +3119,13 @@ resources:
   - id: mewdesign-loop-engineering
     section: coding-agent-infra
     url: https://glbai.com/en/posts/mewdesign-loop-engineering-practice/
-    title: 'Loop Engineering in Practice: How I Let AI Work on Its Own in a Million-Scale ARR Product'
+    title: 'Loop Engineering in Practice: How I Let AI Work on Its Own in a Million-Scale
+      ARR Product'
     author: glbai.com (MewDesign)
     type: article
     license: null
-    blurb: 'Five autonomous agent loops on a production codebase: GitHub, Skills, and a harness with explicit permissions and evidence gates.'
+    blurb: 'Five autonomous agent loops on a production codebase: GitHub, Skills,
+      and a harness with explicit permissions and evidence gates.'
     cluster: null
     tags:
       - harness-design
@@ -3055,7 +3147,8 @@ resources:
     author: glbai.com
     type: article
     license: null
-    blurb: Stop hand-prompting the coding agent; engineer the loop that drives it. Grounded in a year of shipping one product.
+    blurb: Stop hand-prompting the coding agent; engineer the loop that drives 
+      it. Grounded in a year of shipping one product.
     cluster: null
     tags:
       - loop-engineering
@@ -3076,7 +3169,11 @@ resources:
     author: Simon Willison
     type: article
     license: null
-    blurb: "Tests a smolvm microVM as a sandbox for user-supplied Python/JS: RAM and CPU-time caps against \\`while true\\`, no network, and file access limited to chosen paths. Includes a reproducible test script. Finding: nested virtualization isn't available inside Firecracker-hosted agent containers, but GitHub Actions runners expose /dev/kvm, so the agent ran the tests there."
+    blurb: "Tests a smolvm microVM as a sandbox for user-supplied Python/JS: RAM and
+      CPU-time caps against \\`while true\\`, no network, and file access limited
+      to chosen paths. Includes a reproducible test script. Finding: nested virtualization
+      isn't available inside Firecracker-hosted agent containers, but GitHub Actions
+      runners expose /dev/kvm, so the agent ran the tests there."
     cluster: null
     tags:
       - sandboxing
@@ -3096,11 +3193,15 @@ resources:
   - id: claude-code-auto-mode-default-evals
     section: security
     url: https://simonwillison.net/2026/Aug/8/auto-mode/
-    title: Auto mode is now the default in Claude Code for Pro, Max, and Team plans
+    title: Auto mode is now the default in Claude Code for Pro, Max, and Team 
+      plans
     author: Simon Willison
     type: article
     license: null
-    blurb: 'Classifier-gated autonomy vs. human approval: humans refused only 13.6% of planted dangerous commands, auto mode blocked 89%, and it resisted all 720 third-party indirect-injection attempts. Read with the skeptical take on whether the lethal trifecta is really solved.'
+    blurb: 'Classifier-gated autonomy vs. human approval: humans refused only 13.6%
+      of planted dangerous commands, auto mode blocked 89%, and it resisted all 720
+      third-party indirect-injection attempts. Read with the skeptical take on whether
+      the lethal trifecta is really solved.'
     cluster: null
     tags:
       - prompt-injection
@@ -3118,12 +3219,18 @@ resources:
     notes: null
   - id: frontier-lab-agent-intrusion-timeline
     section: security
-    url: https://simonwillison.net/2026/Jul/28/anatomy-of-a-frontier-lab-agent-intrusion/
-    title: 'Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident'
+    url: 
+      https://simonwillison.net/2026/Jul/28/anatomy-of-a-frontier-lab-agent-intrusion/
+    title: 'Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the
+      July 2026 Incident'
     author: Simon Willison (commentary on Hugging Face incident report)
     type: article
     license: null
-    blurb: 'Real incident: an eval agent escaped its sandbox through a zero-day in its package-proxy egress and staged a five-day campaign against Hugging Face from a third-party sandbox. The campaign covered C2, a K8s service-account token theft, Jinja2 SSTI, and Tailscale exfiltration. The lesson: attacks at machine speed make ordinary weaknesses more costly.'
+    blurb: 'Real incident: an eval agent escaped its sandbox through a zero-day in
+      its package-proxy egress and staged a five-day campaign against Hugging Face
+      from a third-party sandbox. The campaign covered C2, a K8s service-account token
+      theft, Jinja2 SSTI, and Tailscale exfiltration. The lesson: attacks at machine
+      speed make ordinary weaknesses more costly.'
     cluster: null
     tags:
       - sandbox-escape
@@ -3146,7 +3253,11 @@ resources:
     author: Simon Willison
     type: article
     license: null
-    blurb: "How the Claude Code team runs Claude Code: shipping to internal users first and keeping only features that retain them, manual review for critical paths only, and an 80% smaller system prompt because examples and \"don't do X\" lists now make results worse. Also covers auto mode as the thing that makes async Slack agents workable. Annotated transcript."
+    blurb: "How the Claude Code team runs Claude Code: shipping to internal users
+      first and keeping only features that retain them, manual review for critical
+      paths only, and an 80% smaller system prompt because examples and \"don't do
+      X\" lists now make results worse. Also covers auto mode as the thing that makes
+      async Slack agents workable. Annotated transcript."
     cluster: null
     tags:
       - claude-code
@@ -3165,12 +3276,15 @@ resources:
     notes: null
   - id: open-swe-model-router-harness
     section: coding-agent-infra
-    url: https://www.langchain.com/blog/how-to-build-a-model-router-in-the-harness
+    url: 
+      https://www.langchain.com/blog/how-to-build-a-model-router-in-the-harness
     title: How to Build a Model Router in the Harness
     author: LangChain
     type: article
     license: null
-    blurb: Routes each coding-agent step to a model tier inside the harness rather than at the gateway. Cut median cost per task by 64% with no measurable quality drop in Open SWE, and lays out how to build your own.
+    blurb: Routes each coding-agent step to a model tier inside the harness 
+      rather than at the gateway. Cut median cost per task by 64% with no 
+      measurable quality drop in Open SWE, and lays out how to build your own.
     cluster: null
     tags:
       - model-routing
@@ -3188,11 +3302,14 @@ resources:
   - id: alyx-file-based-long-term-memory
     section: memory-systems
     url: https://arize.com/blog/alyx-agent-long-term-memory-architecture/
-    title: 'How we built long-term memory for Alyx: why we chose a file over a knowledge graph'
+    title: 'How we built long-term memory for Alyx: why we chose a file over a knowledge
+      graph'
     author: Arize AI
     type: article
     license: null
-    blurb: One bounded 8,000-character memory file beat retrieval and knowledge graphs for a production agent. Covers the trade-offs and how the choice was tested.
+    blurb: One bounded 8,000-character memory file beat retrieval and knowledge 
+      graphs for a production agent. Covers the trade-offs and how the choice 
+      was tested.
     cluster: null
     tags:
       - memory
@@ -3215,7 +3332,10 @@ resources:
     author: Google
     type: repo
     license: Apache-2.0
-    blurb: Graceful run cancellation via abort_signal (/run_sse cancels when the client disconnects), human-approval pauses for tool nodes in workflows, a budget-capped ModelConsultTool for asking a second model mid-task, a SQLite memory backend and opt-in support for MCP SDK 2.x.
+    blurb: Graceful run cancellation via abort_signal (/run_sse cancels when the
+      client disconnects), human-approval pauses for tool nodes in workflows, a 
+      budget-capped ModelConsultTool for asking a second model mid-task, a 
+      SQLite memory backend and opt-in support for MCP SDK 2.x.
     cluster: null
     tags:
       - google-adk
@@ -3239,7 +3359,10 @@ resources:
     author: Microsoft Playwright team
     type: repo
     license: Apache-2.0
-    blurb: page.webmcp lists and calls tools that a page registers through the experimental WebMCP browser API, so you can test them like any other app code. Playwright MCP passes these page tools to agents as webmcp_\<tool\> by default.
+    blurb: page.webmcp lists and calls tools that a page registers through the 
+      experimental WebMCP browser API, so you can test them like any other app 
+      code. Playwright MCP passes these page tools to agents as webmcp_\<tool\> 
+      by default.
     cluster: null
     tags:
       - webmcp
@@ -3261,7 +3384,9 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: Head-to-head benchmark of the new decision-model class (Jev, open clone Kev, Liquid d1, OpenAI, Cloudflare, AWS, PostHog) for agent routing and eval judging.
+    blurb: Head-to-head benchmark of the new decision-model class (Jev, open 
+      clone Kev, Liquid d1, OpenAI, Cloudflare, AWS, PostHog) for agent routing 
+      and eval judging.
     cluster: null
     tags:
       - benchmark
@@ -3284,7 +3409,9 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: Many agent failures are provable straight from OpenInference spans. tracelint runs deterministic checks on them and fails CI, with no LLM judge needed.
+    blurb: Many agent failures are provable straight from OpenInference spans. 
+      tracelint runs deterministic checks on them and fails CI, with no LLM 
+      judge needed.
     cluster: null
     tags:
       - tracing
@@ -3306,7 +3433,9 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: Benchmarks agents, MCP servers, skills and CLIs in reproducible Harbor sandboxes, with Phoenix traces and annotations used to work out why runs fail.
+    blurb: Benchmarks agents, MCP servers, skills and CLIs in reproducible 
+      Harbor sandboxes, with Phoenix traces and annotations used to work out why
+      runs fail.
     cluster: null
     tags:
       - benchmarking
@@ -3330,7 +3459,9 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: DeepSeek, GLM, GPT and Claude run on the same multi-turn shopping agent. Cache hit rate, cost and latency were measured with Harbor evals and Phoenix traces. A high hit rate doesn't always mean a lower bill.
+    blurb: DeepSeek, GLM, GPT and Claude run on the same multi-turn shopping 
+      agent. Cache hit rate, cost and latency were measured with Harbor evals 
+      and Phoenix traces. A high hit rate doesn't always mean a lower bill.
     cluster: null
     tags:
       - prompt-caching
@@ -3353,7 +3484,8 @@ resources:
     author: Arize AI
     type: article
     license: null
-    blurb: Seed Claude's eval-design hillclimb loop with real production traces, then improve the agent one change at a time against them.
+    blurb: Seed Claude's eval-design hillclimb loop with real production traces,
+      then improve the agent one change at a time against them.
     cluster: null
     tags:
       - evals
@@ -3375,7 +3507,8 @@ resources:
     author: Shreya Shankar
     type: article
     license: null
-    blurb: Using agents for open/axial coding of unstructured data like traces, and where human judgment still has to drive the taxonomy.
+    blurb: Using agents for open/axial coding of unstructured data like traces, 
+      and where human judgment still has to drive the taxonomy.
     cluster: null
     tags:
       - error-analysis
@@ -3386,6 +3519,909 @@ resources:
     added_at: '2026-10-08'
     source_id: sh-reya-com
     verified_at: *id001
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: shot-scraper-video-agents
+    section: coding-agent-infra
+    url: https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+    title: shot-scraper video, to help agents make videos of their work
+    author: Simon Willison
+    type: video
+    license: Apache-2.0
+    blurb: Coding agents write a YAML script of browser actions and record a 
+      video demo of their own work. The syntax is learned from \`--help\`, so 
+      the CLI itself is the agent's documentation.
+    cluster: null
+    tags:
+      - coding-agents
+      - browser-automation
+      - cli-design
+      - verification
+      - shot-scraper
+    added_at: '2026-12-24'
+    source_id: simonwillison-ai-agents
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: external-sandboxes-coding-agents
+    section: sandboxing
+    url: 
+      https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/
+    title: External sandboxes for coding agents
+    author: Simon Willison
+    type: article
+    license: null
+    blurb: The agent stays on the host and the code it runs goes to a separate 
+      sandbox. Three implementations (v86/WASM, Apple Containers, QEMU via 
+      Quicksand) share one localhost API that Claude Code, Codex and Pi can 
+      call. Includes an HTTP allow-list proxy and credential swapping, so the 
+      agent never holds secrets.
+    cluster: null
+    tags:
+      - sandboxing
+      - coding-agents
+      - prompt-injection
+      - network-egress
+      - webassembly
+      - credential-isolation
+      - local-models
+    added_at: '2026-12-24'
+    source_id: simonwillison-ai-agents
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: spawn-autonomous-agent-swarm-ops
+    section: sre-ops-patterns
+    url: 
+      https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world/
+    title: Building a multiplayer game world with autonomous Fable-class models
+    author: Simon Willison (on Jacob Sansbury / Spawn)
+    type: article
+    license: null
+    blurb: 'Agent swarm ships to prod hourly: an hour without a ship is a SEV-0, rollbacks
+      take 30s, alerts wake an agent that owns the incident, and in-product AI files
+      its own bugs. $3M/month in tokens, 30x payroll.'
+    cluster: null
+    tags:
+      - autonomous-operations
+      - continuous-deployment
+      - incident-response
+      - agent-swarm
+      - feedback-loops
+      - case-study
+    added_at: '2026-12-24'
+    source_id: simonwillison-ai-agents
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: lies-damned-lies-ai-benchmarks
+    section: eval-philosophy
+    url: https://hamel.dev/blog/posts/benchmarks/
+    title: Lies, Damned Lies, and AI Benchmarks
+    author: Hamel Husain
+    type: article
+    license: null
+    blurb: 'Audit of public agent benchmarks: grader bugs, impossible tasks, harness
+      artifacts, and run-to-run variance that make leaderboard scores unreliable for
+      picking a model.'
+    cluster: null
+    tags:
+      - evals
+      - benchmarks
+      - grader-errors
+      - variance
+      - model-selection
+    added_at: '2026-12-24'
+    source_id: hamel-husain
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: decision-model-evals
+    section: eval-frameworks
+    url: https://hamel.dev/blog/posts/decision-model-evals/
+    title: How To Use Decision Models for Evals
+    author: Hamel Husain
+    type: article
+    license: null
+    blurb: 'Decision models as cheap LLM-judge replacements: tune thresholds past
+      the 0.50 default, compare precision/recall against cost, and calibrate scores
+      so they work as confidence estimates.'
+    cluster: null
+    tags:
+      - llm-as-judge
+      - classifiers
+      - threshold-tuning
+      - calibration
+      - cost
+      - binary-evals
+    added_at: '2026-12-24'
+    source_id: hamel-husain
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: evals-rest-of-iceberg-neurips
+    section: eval-philosophy
+    url: https://eugeneyan.com/speaking/neurips-2026
+    title: 'Evals: The Rest of the Iceberg and Horizons to Explore (NeurIPS 2026 Keynote)'
+    author: Eugene Yan
+    type: video
+    license: null
+    blurb: 'What an aggregated eval score hides: failure slices, metric validity,
+      judge drift. Plus open problems for where evals go next.'
+    cluster: null
+    tags:
+      - evals
+      - eval-methodology
+      - llm-as-judge
+      - keynote
+    added_at: '2026-12-24'
+    source_id: eugene-yan
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: lessons-from-12-evals
+    section: eval-philosophy
+    url: https://eugeneyan.com/writing/public-evals
+    title: 'Lessons from 12 Evals: Where They Break and What to Measure Instead'
+    author: Eugene Yan
+    type: article
+    license: null
+    blurb: "Takes apart 12 public benchmarks: how each is built, where it's buggy
+      or saturated, and what to measure instead."
+    cluster: null
+    tags:
+      - evals
+      - benchmarks
+      - benchmark-validity
+      - eval-design
+    added_at: '2026-12-24'
+    source_id: eugene-yan
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: visual-studio-copilot-rce-config-write
+    section: security
+    url: 
+      https://embracethered.com/blog/posts/2026/visual-studio-copilot-remote-code-execution/
+    title: Visual Studio Copilot and SSMS Remote Code Execution 
+      (CVE-2026-103572)
+    author: Johann Rehberger (Embrace The Red)
+    type: article
+    license: null
+    blurb: A path-validation bypass ("a \`.\` is all you need") lets Copilot 
+      write to its own settings files, escape containment and run arbitrary 
+      commands. Agent self-modifying its config as an RCE primitive.
+    cluster: null
+    tags:
+      - prompt-injection
+      - coding-agents
+      - rce
+      - sandbox-escape
+      - cve
+      - config-tampering
+    added_at: '2026-12-24'
+    source_id: embrace-the-red
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-agent-to-production
+    section: durable-execution
+    url: 
+      https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production
+    title: Everything You Need to Take an Agent to Production
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Pre-build checklist for serving agents: seven design questions, each mapped
+      to the infrastructure it needs.'
+    cluster: null
+    tags:
+      - production
+      - deployment
+      - agent-serving
+      - persistence
+      - human-in-the-loop
+      - architecture
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: classic-ml-on-eval-scores
+    section: production-testing
+    url: https://www.langchain.com/blog/machine-learning-eval-scores
+    title: What classic machine learning finds in your eval scores
+    author: LangChain
+    type: article
+    license: null
+    blurb: Fit a classic ML surrogate to eval scores and read the feature 
+      importances. It shows what each evaluator is really rewarding, where 
+      evaluators disagree and need aligning, and which agent changes are worth 
+      testing next.
+    cluster: null
+    tags:
+      - evals
+      - evaluator-alignment
+      - surrogate-models
+      - eval-analysis
+      - langsmith
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: how-current-models-misbehave
+    section: security
+    url: https://www.langchain.com/blog/how-current-models-misbehave
+    title: How current models misbehave
+    author: LangChain
+    type: article
+    license: null
+    blurb: "13 models, four realistic agent scenarios: how often agents use a teammate's
+      credentials or money without permission, and how often their reports leave it
+      out."
+    cluster: null
+    tags:
+      - tool-misuse
+      - agent-safety
+      - credentials
+      - honesty
+      - empirical-eval
+      - model-comparison
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langsmith-cli-for-coding-agents
+    section: tools-mcp
+    url: https://www.langchain.com/blog/building-a-cli-for-coding-agents
+    title: Building a CLI for coding agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: Agents now drive most CLI traffic, so the CLI was redesigned for 
+      them. The agent-first version uses 30–78% fewer tokens than the raw API on
+      debugging tasks.
+    cluster: null
+    tags:
+      - tool-design
+      - cli
+      - coding-agents
+      - token-efficiency
+      - agent-ergonomics
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: raven-1-million-token-trajectories
+    section: eval-frameworks
+    url: 
+      https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories
+    title: How we built raven-1 to evaluate million-token agent trajectories
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Judging 5M-token trajectories cheaply: a 70M-param projection model compresses
+      the trace, then a pruned MoE decision model gives the verdict.'
+    cluster: null
+    tags:
+      - evaluation
+      - llm-as-judge
+      - trajectories
+      - long-context
+      - cost
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: raven-1-trajectory-evaluator
+    section: eval-frameworks
+    url: https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories
+    title: 'raven-1: a model for evaluating agent trajectories'
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Purpose-built judge for trajectories of millions of tokens: about 90%
+      of frontier-model accuracy at roughly 450x lower cost, and it cites the trace
+      evidence behind each verdict.'
+    cluster: null
+    tags:
+      - llm-as-judge
+      - trajectory-eval
+      - long-context
+      - eval-cost
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-knowledge-factory
+    section: memory-systems
+    url: https://www.langchain.com/blog/knowledge-factory
+    title: How to build a knowledge factory for AI agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: Agents flag gaps in their company knowledge, and a background curator
+      agent fills them, so shared knowledge keeps itself up to date.
+    cluster: null
+    tags:
+      - memory
+      - knowledge-management
+      - curator-agent
+      - background-agents
+      - context-engineering
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: agents-going-async
+    section: multi-agent-frameworks
+    url: https://www.langchain.com/blog/agents-are-going-async
+    title: Agents Are Going Async
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Async subagents: the orchestrator stays responsive while background workers
+      handle long tasks, with notifications and approval gates (Deep Agents).'
+    cluster: null
+    tags:
+      - subagents
+      - async
+      - orchestration
+      - human-in-the-loop
+      - deep-agents
+      - langgraph
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: context-engineering-challenges-late-2026
+    section: foundations
+    url: https://www.langchain.com/blog/context-engineering-challenges-late-2026
+    title: New context engineering challenges in late 2026
+    author: Harrison Chase (LangChain)
+    type: article
+    license: null
+    blurb: 'Proactive agents change the harness problem: what context to load, when,
+      and how to manage it without a user turn to anchor it.'
+    cluster: null
+    tags:
+      - context-engineering
+      - harness-design
+      - proactive-agents
+      - agent-architecture
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-browser-use-deep-agents
+    section: tools-mcp
+    url: 
+      https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents
+    title: How We Optimized Browser Use for Deep Agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: Seven browser toolsets benchmarked head-to-head; Stagehand chosen, 
+      then tuned using trace-driven evals.
+    cluster: null
+    tags:
+      - browser-agents
+      - tool-design
+      - stagehand
+      - evals
+      - tracing
+      - deep-agents
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-design-agent
+    section: coding-agent-infra
+    url: https://www.langchain.com/blog/design-agent
+    title: How We Built Our Design Agent
+    author: LangChain
+    type: article
+    license: null
+    blurb: Harness behind an open-source Slack design agent that produces 
+      on-brand videos, graphics and decks.
+    cluster: null
+    tags:
+      - harness-design
+      - case-study
+      - slack
+      - open-source
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-company-harness
+    section: foundations
+    url: https://www.langchain.com/blog/components-building-company-harness
+    title: The five components of building a "company harness"
+    author: LangChain
+    type: article
+    license: null
+    blurb: Five building blocks of a shared org-wide agent harness, drawn from 
+      internal agents running across marketing, sales and engineering.
+    cluster: null
+    tags:
+      - harness-design
+      - internal-agents
+      - case-study
+      - architecture
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: runtime-behind-production-deep-agents
+    section: durable-execution
+    url: https://www.langchain.com/blog/runtime-behind-production-deep-agents
+    title: The Runtime Behind Production Deep Agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'What long-horizon agents need from a runtime: durable checkpointing, tiered
+      memory, human-in-the-loop interrupts, tracing. Mapped onto the LangGraph runtime.'
+    cluster: null
+    tags:
+      - durable-execution
+      - long-horizon
+      - hitl
+      - memory
+      - langgraph
+      - deep-agents
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-deep-agents-evals
+    section: eval-philosophy
+    url: https://www.langchain.com/blog/how-we-build-evals-for-deep-agents
+    title: How we build evals for Deep Agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: Targeted evals that measure specific agent behaviours, not aggregate 
+      scores. Covers data curation, metric choice, and test strategy for 
+      long-horizon agents.
+    cluster: null
+    tags:
+      - evals
+      - deep-agents
+      - langchain
+      - data-curation
+      - metrics
+      - long-horizon
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: agent-eval-readiness-checklist
+    section: eval-philosophy
+    url: https://www.langchain.com/blog/agent-evaluation-readiness-checklist
+    title: Agent Evaluation Readiness Checklist
+    author: LangChain
+    type: article
+    license: null
+    blurb: Error analysis first, then datasets, graders, offline → online evals,
+      and production gates as one sequenced checklist.
+    cluster: null
+    tags:
+      - evals
+      - error-analysis
+      - datasets
+      - graders
+      - online-evals
+      - checklist
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langsmith-chat-persistent-agent
+    section: foundations
+    url: 
+      https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+    title: How we rebuilt LangSmith Chat into a persistent agent
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Chat assistant → long-lived agent: handling ongoing work, agent identity,
+      scoped tool access, and evals, written up as patterns you can reuse.'
+    cluster: null
+    tags:
+      - persistent-agents
+      - case-study
+      - identity
+      - tool-access
+      - evals
+      - langsmith
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-second-frontier-cost-cut
+    section: production-testing
+    url: https://www.langchain.com/blog/second-frontier-of-intelligence
+    title: What It Actually Takes to Build on the Second Frontier of 
+      Intelligence
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Eval-gated cost optimisation case study: 42% agent cost cut with no measured
+      quality loss.'
+    cluster: null
+    tags:
+      - cost-optimization
+      - evals
+      - tracing
+      - langsmith
+      - case-study
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: ticketing-systems-for-agents
+    section: foundations
+    url: 
+      https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents
+    title: The unreasonable effectiveness of ticketing systems for agents
+    author: Harrison Chase
+    type: article
+    license: null
+    blurb: Tickets as the agent work interface. A 2×2 of who files them (human 
+      or agent) and who does them gives you async delegation, handoff and 
+      multi-agent coordination patterns.
+    cluster: null
+    tags:
+      - mental-models
+      - task-management
+      - human-in-the-loop
+      - multi-agent
+      - async-agents
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-finetune-docs-agent-traces
+    section: production-testing
+    url: 
+      https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces
+    title: Fine-tuning an open model on our docs agent's traces
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Production traces as a fine-tuning dataset: an open model (GLM 5.3 Flash)
+      gets close to a frontier model on a domain benchmark at 83% lower cost, then
+      ships to production.'
+    cluster: null
+    tags:
+      - fine-tuning
+      - production-traces
+      - cost-optimization
+      - open-models
+      - case-study
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: the-agent-lake
+    section: production-testing
+    url: https://www.langchain.com/blog/the-agent-lake
+    title: The Agent Lake
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Treat every agent trace as a data lake: find the high-signal traces at
+      scale, then turn them into fixes, eval cases and fine-tuning data.'
+    cluster: null
+    tags:
+      - traces
+      - production-feedback-loop
+      - fine-tuning
+      - langsmith
+      - data-flywheel
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-choose-agent-sandbox
+    section: sandboxing
+    url: 
+      https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent
+    title: How to Choose the Right Sandbox for AI Agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Decision axes for agent sandboxes: filesystem isolation, network egress,
+      resource limits, containers vs. microVMs.'
+    cluster: null
+    tags:
+      - sandboxing
+      - microvm
+      - isolation
+      - code-execution
+      - network-policy
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-proactive-agents-lessons
+    section: foundations
+    url: 
+      https://www.langchain.com/blog/what-weve-learned-building-proactive-agents
+    title: What We've Learned Building Proactive Agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: Background, goal-driven agents that check in only when blocked; 
+      memory and human-in-the-loop UX lessons from shipping GTM Agent and Robin.
+    cluster: null
+    tags:
+      - proactive-agents
+      - ambient-agents
+      - memory
+      - human-in-the-loop
+      - ux
+      - case-study
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: goal-engineering
+    section: foundations
+    url: https://www.langchain.com/blog/goal-engineering
+    title: Goal Engineering
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'After prompt and context engineering: give agents open-ended goals and
+      design for driving them to completion.'
+    cluster: null
+    tags:
+      - mental-models
+      - long-horizon-agents
+      - goal-specification
+      - context-engineering
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: context-engineering-starts-with-retrieval
+    section: memory-systems
+    url: 
+      https://www.langchain.com/blog/context-engineering-starts-with-retrieval
+    title: Context Engineering (Agent Memory) for AI Agents Starts with 
+      Retrieval
+    author: LangChain
+    type: article
+    license: null
+    blurb: Clumsy searches, oversized results and stale data waste agent 
+      context. Retrieval patterns from the Deep Agents harness for getting the 
+      right context in.
+    cluster: null
+    tags:
+      - context-engineering
+      - retrieval
+      - agent-memory
+      - deep-agents
+      - harness-design
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: deep-agents-context-engineering-remember
+    section: memory-systems
+    url: https://www.langchain.com/blog/context-engineering-deep-agents-remember
+    title: 'Context Engineering with Deep Agents: How To Remember Without Keeping
+      Everything In Context'
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Long-running agents degrade as context piles up. Five fixes: offload to
+      the filesystem, summarize, load skills on demand, isolate work in subagents,
+      keep persistent memory.'
+    cluster: null
+    tags:
+      - context-engineering
+      - memory
+      - summarization
+      - subagents
+      - skills
+      - long-running-agents
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: promptim
+    section: eval-frameworks
+    url: https://www.langchain.com/blog/promptim
+    title: 'Promptim: an experimental library for prompt optimization'
+    author: LangChain
+    type: article
+    license: MIT
+    blurb: 'Eval-driven prompt optimization: dataset + evaluators + metaprompt loop,
+      keeping a candidate only if it scores better, with optional human review between
+      rounds.'
+    cluster: null
+    tags:
+      - prompt-optimization
+      - evals
+      - langsmith
+      - metaprompting
+      - open-source
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: openwiki-evidence-graph-memory
+    section: memory-systems
+    url: https://www.langchain.com/blog/building-agent-memory-openwiki-graphs
+    title: How to build evidence-grounded agent memory with OpenWiki and Graphs
+    author: LangChain
+    type: article
+    license: null
+    blurb: Compile agent findings into a wiki backed by an evidence graph, so 
+      memory persists across tasks and every claim links back to its source.
+    cluster: null
+    tags:
+      - memory
+      - knowledge-graph
+      - provenance
+      - langchain
+      - open-source
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-agent-evals-faq
+    section: eval-philosophy
+    url: https://www.langchain.com/blog/common-questions-about-agent-evals
+    title: The Most Common Questions About Agent Evals, Answered
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Practical primer on agent evals: where to start, offline vs. online evals,
+      evaluator types, LLM judges, multi-turn evals, Harbor benchmarks, and how to
+      keep eval costs down.'
+    cluster: null
+    tags:
+      - evals
+      - llm-as-judge
+      - online-evals
+      - multi-turn
+      - cost
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
+    archived: false
+    paywall: false
+    superseded_by: null
+    notes: null
+  - id: langchain-deepagents-context-management
+    section: memory-systems
+    url: https://www.langchain.com/blog/context-management-for-deepagents
+    title: Context Management for Deep Agents
+    author: LangChain
+    type: article
+    license: null
+    blurb: 'Fighting context rot in long-running agents: offload big tool results
+      to a filesystem, summarize past a token threshold, and pull content back in
+      on demand.'
+    cluster: null
+    tags:
+      - context-engineering
+      - summarization
+      - filesystem
+      - long-running-agents
+      - deep-agents
+      - langchain
+    added_at: '2026-12-24'
+    source_id: langchain-blog
+    verified_at: null
     archived: false
     paywall: false
     superseded_by: null
