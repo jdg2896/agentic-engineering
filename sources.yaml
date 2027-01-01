@@ -35,13 +35,11 @@ sources:
     url: https://eugeneyan.com/rss/
     cadence: weekly
     last_checked_at: 2026-10-08
-    consecutive_failures: 0
-    failing_since: null
-    last_http_status: 200
-    newest_entry_at: 2026-06-21
     feed_title: Eugene Yan
     site_url: https://eugeneyan.com
-    enabled: true
+    enabled: false
+    retired_at: 2027-01-01
+    retired_reason: dead-silent
     notes: null
 
   - id: chip-huyen
@@ -375,4 +373,14 @@ sources:
     enabled: true
     notes: Added by Source review from Citation mining
     added_at: 2026-12-02
+    added_by: source-review
+
+  - id: github-com-google-adk-recipes
+    type: github-releases
+    url: https://github.com/google/adk-recipes/releases.atom
+    cadence: weekly
+    last_checked_at: 2026-07-01
+    enabled: true
+    notes: Added by Source review from Citation mining
+    added_at: 2027-01-01
     added_by: source-review

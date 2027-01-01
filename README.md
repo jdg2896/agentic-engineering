@@ -230,5 +230,4 @@ _Opinionated. No tutorials, no listicles, no marketing. Continuously maintained 
 - [Embrace The Red](https://embracethered.com/blog/) — 6 Resources in the guide, mostly Security for agents
 - [Simon Willison's Weblog: coding-agents](http://simonwillison.net/) — 6 Resources in the guide, mostly Security for agents
 - [Elliot's Harness Lab | English](https://glbai.com/) — 4 Resources in the guide, mostly Security for agents
-- [Eugene Yan](https://eugeneyan.com) — 4 Resources in the guide, mostly Evaluation — philosophy (read these first)
 - [Hamel's Blog](https://hamel.dev/) — 4 Resources in the guide, mostly Evaluation — philosophy (read these first)
